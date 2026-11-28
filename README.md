@@ -2,6 +2,10 @@
 
 Explore the weather. Anywhere.
 
+## Live Demo
+
+[Launch NexWeather](https://josegerardo70mx.github.io/nexweather/)
+
 NexWeather is a modern, bilingual weather application
 built with Vue 3, TypeScript and Vite.
 
