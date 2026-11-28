@@ -1,68 +1,60 @@
-# NexWeather ☀️
+# ☀️ NexWeather
 
-A modern, responsive weather application built with Vue 3,
-TypeScript, and Vite.
+Explore the weather. Anywhere.
 
-Explore current weather conditions and forecasts for cities
-around the world through a clean and intuitive interface.
+NexWeather is a modern, bilingual weather application
+built with Vue 3, TypeScript and Vite.
 
 ## Features
 
 - Global city search
-- Real-time weather information from Open-Meteo
-- Current temperature
-- Feels-like temperature
-- Relative humidity
-- Wind speed
+- Current weather conditions
+- Real-feel temperature
+- Humidity and wind speed
 - 7-day weather forecast
-- English and Spanish interface
-- Responsive dark-themed design
+- English and Spanish language support
+- Responsive mobile-friendly design
+- Dark-themed user interface
 
-## Technologies
+## Tech Stack
 
 - Vue 3
 - TypeScript
 - Vite
 - CSS3
-- Open-Meteo API
+- REST API
 
 ## Getting Started
 
+Clone the repository:
+
+    git clone https://github.com/josegerardo70mx/nexweather.git
+
 Install dependencies:
 
+    cd nexweather
     npm install
 
 Start the development server:
 
     npm run dev
 
-Build for production:
+## Production Build
 
     npm run build
 
-## Roadmap
+## About the Project
 
-- Complete English and Spanish localization
-- Celsius and Fahrenheit selector
-- Automatic geolocation
-- Day and night weather icons
-- Save user preferences
-- Public deployment
-
-## Weather Data
-
-Weather and geocoding data provided by Open-Meteo.
-
-https://open-meteo.com/
-
-## Project Status
-
-Under active development.
+NexWeather is a frontend portfolio project focused
+on modern web development, usability, responsive
+design and API integration.
 
 ## Developer
 
-Quiero Mi Web Digital
+Developed by Quiero Mi Web Digital.
 
-https://quieromiwebdigital.com/
+https://quieromiwebdigital.com
 
-Ideas claras. Código cuidado. Webs que conectan.
+---
+
+Built with passion for web development.

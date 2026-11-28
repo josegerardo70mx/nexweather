@@ -121,7 +121,7 @@ function weatherIcon(code: number): string {
 
 function formatDay(date: string): string {
   return new Date(`${date}T12:00:00`).toLocaleDateString(
-    'en-US',
+    language.value === 'es' ? 'es-MX' : 'en-US',
     { weekday: 'short' }
   )
 }
@@ -152,9 +152,11 @@ function formatDay(date: string): string {
       <form class="search" @submit.prevent="handleSearch">
         <input
           v-model="city"
+          id="city-search"
+          name="city"
           type="search"
           :placeholder="t.placeholder"
-          aria-label="City name"
+          :aria-label="language === 'es' ? 'Nombre de la ciudad' : 'City name'"
         />
           <button type="submit" :disabled="loading">
   {{ loading ? t.loading : t.search }}
